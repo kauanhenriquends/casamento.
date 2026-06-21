@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <link rel="stylesheet" href="style.css">
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Kauan & Gabriela — 14 de Junho de 2025</title>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,300;1,400&family=Jost:wght@300;400;500&display=swap" rel="stylesheet" />
+</head>
+<body>
+
+<!-- ──────────── HERO ──────────── -->
+<section id="hero">
+  <!-- Troque o src pela foto de vocês -->
+  <img class="bg" src="src/WhatsApp Image 2026-04-19 at 19.54.00.jpeg" alt="Kauan e Gabriela" />
+  <div class="hero-overlay"></div>
+
+  <div class="hero-content">
+    <p class="hero-tag">Você está convidado para nosso asamento</p>
+    <h1 class="hero-names">Kauan<br/><em>&</em><br/>Gabriela</h1>
+    <div class="hero-divider"></div>
+    <p class="hero-date">14 de outubro de 2027 &nbsp;·&nbsp; Salão esqueci o nome &nbsp;·&nbsp; Rio de Janeiro</p>
+  </div>
+
+  <div class="hero-scroll" onclick="document.getElementById('historia').scrollIntoView({behavior:'smooth'})">
+    <span></span>
+    rolar
+  </div>
+</section>
+
+
+<!-- ──────────── NOSSA HISTÓRIA ──────────── -->
+<section id="historia">
+  <span class="section-tag">01 — Nossa história</span>
+  <h2 class="section-title">Como tudo <em>começou</em></h2>
+  <div class="divider-line" style="margin:0 auto 2rem;"></div>
+
+  <p class="historia-body">
+    Foi num dia comum que dois olhares se encontraram — e nada voltou a ser tão comum assim.
+    Kauan e Gabriela descobriram que o amor não precisa de grandes palcos, apenas de
+    momentos verdadeiros compartilhados com leveza e cuidado.
+    <br/><br/>
+    Entre sorrisos, aventuras e muito café, construíram uma história que hoje transborda
+    gratidão. E agora, diante de todos que amam, escolhem se escolher para sempre.
+  </p>
+
+  <p class="historia-quote">
+    "Escolher você todos os dias<br/>é a decisão mais fácil da minha vida."
+  </p>
+
+  <p class="historia-body">
+    Gostaríamos muito de ter você ao nosso lado neste dia tão especial.
+    Sua presença é o presente mais bonito que poderíamos receber.
+  </p>
+</section>
+
+
+<!-- ──────────── PRESENTES ──────────── -->
+<section id="presentes" style="max-width:900px;">
+  <span class="section-tag">02 — Lista de presentes</span>
+  <h2 class="section-title">Presente com <em>amor</em></h2>
+  <div class="divider-line"></div>
+  <p style="margin-bottom:2.5rem;font-size:0.95rem;color:#5a3d30;line-height:1.8;">
+    Se desejar nos presentear, escolha uma das opções abaixo. O pagamento é feito com
+    segurança pelo Mercado Pago e cai diretamente na nossa conta. 💛
+  </p>
+
+  <div class="gift-grid">
+
+    <div class="gift-card">
+      <div class="gift-icon">🍽️</div>
+      <div class="gift-name">Jantar do Casal</div>
+      <div class="gift-desc">Uma noite especial para dois em um restaurante romântico da nossa escolha.</div>
+      <div class="gift-price">R$ 350,00</div>
+      <button class="btn-gift" onclick="openModal('Jantar do Casal', 35000)">Presentear</button>
+    </div>
+
+    <div class="gift-card">
+      <div class="gift-icon">✈️</div>
+      <div class="gift-name">Viagem dos Sonhos</div>
+      <div class="gift-desc">Contribua para a lua de mel dos noivos e torne esse sonho realidade.</div>
+      <div class="gift-price">R$ 500,00</div>
+      <button class="btn-gift" onclick="openModal('Viagem dos Sonhos', 50000)">Presentear</button>
+    </div>
+
+    <div class="gift-card">
+      <div class="gift-icon">🛋️</div>
+      <div class="gift-name">Lar Doce Lar</div>
+      <div class="gift-desc">Ajude a decorar o novo lar do casal com este presente especial.</div>
+      <div class="gift-price">R$ 250,00</div>
+      <button class="btn-gift" onclick="openModal('Lar Doce Lar', 25000)">Presentear</button>
+    </div>
+
+    <div class="gift-card">
+      <div class="gift-icon">💆</div>
+      <div class="gift-name">Spa do Casal</div>
+      <div class="gift-desc">Um dia de relaxamento e bem-estar para os noivos aproveitarem juntos.</div>
+      <div class="gift-price">R$ 280,00</div>
+      <button class="btn-gift" onclick="openModal('Spa do Casal', 28000)">Presentear</button>
+    </div>
+
+    <div class="gift-card">
+      <div class="gift-icon">📸</div>
+      <div class="gift-name">Ensaio Fotográfico</div>
+      <div class="gift-desc">Registros eternos de momentos que ficarão para sempre na memória.</div>
+      <div class="gift-price">R$ 400,00</div>
+      <button class="btn-gift" onclick="openModal('Ensaio Fotográfico', 40000)">Presentear</button>
+    </div>
+
+    <div class="gift-card">
+      <div class="gift-icon">🎁</div>
+      <div class="gift-name">Surpresa do Coração</div>
+      <div class="gift-desc">Contribua com qualquer valor e deixe o amor falar mais alto.</div>
+      <div class="gift-price">Livre</div>
+      <button class="btn-gift" onclick="openModal('Surpresa do Coração', 10000)">Presentear</button>
+    </div>
+
+  </div>
+</section>
+
+
+<!-- ──────────── CONFIRMAÇÃO ──────────── -->
+<section id="confirmacao">
+  <span class="section-tag">03 — Confirmação de presença</span>
+  <h2 class="section-title">Você vai <em>estar lá?</em></h2>
+  <div class="divider-line" style="margin:0 auto 2rem;"></div>
+  <p style="margin-bottom:2rem;font-size:0.95rem;color:#5a3d30;line-height:1.8;">
+    Por favor, confirme sua presença até <strong>31 de maio de 2025</strong>.
+  </p>
+
+  <div class="confirm-form">
+    <input type="text" id="nome" placeholder="Nome completo" />
+    <input type="tel" id="telefone" placeholder="Número de telefone (com DDD)" />
+    <button class="btn-confirm" onclick="confirmarPresenca()">✓ Confirmar presença</button>
+    <p class="confirm-note">Ao confirmar, você será redirecionado ao WhatsApp dos noivos.</p>
+  </div>
+</section>
+
+
+<!-- ──────────── FOOTER ──────────── -->
+<footer>
+  "E viveram felizes para sempre." &nbsp;·&nbsp; Kauan &amp; Gabriela — 14.06.2025
+</footer>
+
+
+<!-- ──────────── MODAL PAGAMENTO ──────────── -->
+<div class="modal-overlay" id="modalOverlay" onclick="closeModalOutside(event)">
+  <div class="modal-box">
+    <button class="modal-close" onclick="closeModal()">×</button>
+    <p style="font-size:0.65rem;letter-spacing:0.3em;text-transform:uppercase;color:var(--rose);margin-bottom:0.5rem;">Presentear com amor</p>
+    <h3 class="modal-title" id="modalTitle">Jantar do Casal</h3>
+    <p class="modal-price" id="modalPrice">R$ 350,00</p>
+    <button class="btn-pay" onclick="pagarMercadoPago()" id="btnPay">
+      💳 Pagar com Mercado Pago
+    </button>
+    <p class="modal-loading" id="modalStatus"></p>
+    <p class="mp-logo">PAGAMENTO SEGURO · MERCADO PAGO</p>
+  </div>
+</div>
+
+
+<script src="script.js">
+</script>
+</body>
+</html>
